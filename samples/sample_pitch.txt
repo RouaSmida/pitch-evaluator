@@ -1,0 +1,120 @@
+SLIDE 1 — COVER
+Company: LoanBridge
+Tagline: Instant micro-credit for Africa's informal workforce
+Stage: Pre-Seed | Raising: $500K
+Founders: Karim Ezzine (CEO) & Amira Ben Salah (CTO)
+
+---
+
+SLIDE 2 — PROBLEM
+65% of sub-Saharan Africa's workforce operates in the informal economy.
+These workers — street vendors, delivery drivers, domestic workers — have no credit history,
+no payslips, and no access to bank loans.
+
+When they face a cash crisis (medical bill, equipment replacement, school fees),
+their only options are:
+  • Family/friends (unreliable, slow)
+  • Loan sharks (200–400% APR)
+  • Selling assets (irreversible)
+
+Result: $220B in unmet micro-credit demand across SSA.
+Source: World Bank Financial Inclusion Report 2023.
+
+---
+
+SLIDE 3 — SOLUTION
+LoanBridge is a mobile-first micro-lending platform that uses alternative data
+to score informal workers and disburse loans in under 4 minutes.
+
+Alternative data sources we use:
+  • Mobile money transaction history (M-Pesa, Wave, Orange Money)
+  • Airtime top-up patterns
+  • GPS mobility data (work consistency)
+  • Social graph trustworthiness score
+
+Loan range: $20–$500 | Repayment: 7–90 days | APR: 45% (vs 300%+ for informal lenders)
+
+---
+
+SLIDE 4 — PRODUCT
+Current product status: Beta live in Nairobi, Kenya.
+  → 2,200 loans disbursed since March 2024
+  → Avg loan size: $85
+  → 30-day repayment rate: 91%
+  → NPS: 74
+
+Tech stack: Python/FastAPI backend | React Native app | Custom ML credit scoring model
+Integration: M-Pesa API (live), Wave (in progress)
+
+---
+
+SLIDE 5 — MARKET
+TAM: $380B — total micro-lending market in SSA
+SAM: $22B — mobile-money-enabled informal workforce segment
+SOM: $180M — Kenya + Ivory Coast within 36 months
+
+Market growing at 19% CAGR (GSMA Mobile Money Report 2024).
+Kenya alone: 17M informal workers, 89% mobile money penetration.
+
+---
+
+SLIDE 6 — BUSINESS MODEL
+Revenue streams:
+  1. Origination fee: 5% per loan (primary)
+  2. Premium subscription: $3/month for repeat borrowers (credit builder dashboard)
+  3. Data licensing: anonymized spending insights to FMCG partners (future)
+
+Unit economics (current):
+  • CAC: $4.20
+  • LTV (12-month): $31
+  • LTV/CAC: 7.4x
+  • Gross margin on lending: 38%
+
+---
+
+SLIDE 7 — TRACTION
+  • $187,000 in loans disbursed to date
+  • 2,200 active borrowers
+  • MoM growth: 34%
+  • Default rate: 9% (industry avg: 14%)
+  • 3 FMCG pilot data partnerships signed (Unilever, Nestlé Kenya)
+  • Featured in TechCrunch Africa, selected for GSMA Ecosystem Accelerator 2024
+
+---
+
+SLIDE 8 — GO-TO-MARKET
+Phase 1 (0–12 months): Kenya — organic via mobile money agent network + WhatsApp referral
+Phase 2 (12–24 months): Ivory Coast, Senegal — Wave partnership for embedded distribution
+Phase 3 (24–36 months): Nigeria, Ghana — B2B2C via gig platform partnerships (Bolt, Jumia Food)
+
+Customer acquisition: agent-led onboarding costs $1.80, referral costs $0.90.
+
+---
+
+SLIDE 9 — TEAM
+Karim Ezzine — CEO
+  Former product lead at M-Pesa (3 years), MBA Wharton, built 2 fintech products in MENA.
+
+Amira Ben Salah — CTO
+  Ex-Paystack ML engineer, built fraud detection systems processing $2B/year in transactions.
+  MSc Computer Science, University of Cape Town.
+
+Advisor: Dr. Osei Mensah — Former Central Bank of Ghana fintech regulation lead.
+
+Hiring with this round: 2 credit risk analysts, 1 Android engineer.
+
+---
+
+SLIDE 10 — THE ASK
+Raising: $500,000 Pre-Seed
+Use of funds:
+  → 40% — Loan book capital (grow disbursement capacity)
+  → 30% — Engineering (model improvement, Wave integration)
+  → 20% — Market expansion (Ivory Coast launch)
+  → 10% — Operations & compliance
+
+Milestones this round funds:
+  • 10,000 active borrowers
+  • $2M in total loans disbursed
+  • Break-even unit economics
+  • Series A readiness (targeting Q4 2025)

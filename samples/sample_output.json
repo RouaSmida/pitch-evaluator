@@ -1,0 +1,27 @@
+{
+  "source": "samples/sample_pitch.txt",
+  "evaluated_at": "2026-06-24T10:00:00",
+  "average_score": 8.0,
+  "summary": "LoanBridge presents a well-structured pre-seed opportunity in African micro-lending, targeting a real and quantified pain point with a data-driven credit model showing early product-market fit. The team credentials are unusually strong for this stage, and the 91% repayment rate on live loans provides meaningful validation. The primary concern is loan book capital intensity at this funding size — $200K deployed into loans leaves thin runway for the growth claims.",
+  "strengths": [
+    "Live traction with verifiable metrics: 2,200 borrowers, 91% repayment rate, and 34% MoM growth is compelling for pre-seed in emerging markets",
+    "Founding team has direct, relevant operational experience — M-Pesa product lead + Paystack ML engineer is a near-ideal combination for this problem",
+    "LTV/CAC of 7.4x with a $4.20 CAC is exceptionally strong unit economics for a lending product; if the 12-month LTV holds at scale, this is a high-quality business",
+    "Default rate of 9% vs 14% industry average suggests the alternative data model is genuinely differentiated, not just a repositioning of existing approaches"
+  ],
+  "weaknesses": [
+    "The $500K ask is structurally problematic: allocating 40% ($200K) to loan book capital while also funding engineering, expansion, and operations creates a capital allocation conflict — micro-lenders typically separate debt facility from equity raise",
+    "Market sizing methodology is not explained — the jump from $380B TAM to $180M SOM is a 99.95% reduction with no derivation, which will fail scrutiny in partner meeting",
+    "No mention of regulatory status: operating a lending business in Kenya requires CBK licensing; absence of any compliance discussion is a significant omission for a fintech raising institutional capital",
+    "Premium subscription at $3/month in the informal worker segment is a pricing risk — the deck does not show subscription conversion data to validate willingness to pay"
+  ],
+  "investor_risks": [
+    "Regulatory risk — CBK (Kenya) has tightened digital lending regulations in 2022-2024; without explicit licensing status, investors cannot assess legal operational risk",
+    "Loan book capital intensity — equity-funded loan books at this scale cannot reach the $2M disbursement milestone without either additional debt financing or the math doesn't work; no mention of a debt facility",
+    "Model risk at scale — a 9% default rate on 2,200 loans averaging $85 in a beta cohort may not reflect performance on a 10,000-borrower portfolio with larger loan sizes and less controlled onboarding",
+    "Competitive moat — M-Pesa has launched Fuliza (overdraft product), Safaricom has distribution advantages; the deck does not address why LoanBridge wins against a telco with 89% market penetration"
+  ],
+  "missing_sections": [],
+  "verdict": "Maybe",
+  "verdict_rationale": "Strong team and early traction clear the product bar, but the regulatory gap and structurally flawed use-of-funds breakdown require resolution before this can progress to term sheet."
+}
